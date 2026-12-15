@@ -1,6 +1,6 @@
 {
   "schema": "gold-iran-market-v3",
-  "updated_at": "2026-12-14T06:46:00Z",
+  "updated_at": "2026-12-15T02:51:00Z",
   "source": "TGJU",
   "symbol": "IRG18",
   "currency": "IRR",
@@ -36592,6 +36592,11 @@
       "time": "2026-12-14T06:45:00Z",
       "price": 256521000,
       "source": "TGJU"
+    },
+    {
+      "time": "2026-12-15T02:50:00Z",
+      "price": 256551000,
+      "source": "TGJU"
     }
   ],
   "history_10y_close": [
@@ -54192,7 +54197,7 @@
     "historical_bootstrap_status": "complete",
     "daily_history_note": "Daily OHLC comes from TGJU. No synthetic candles are created.",
     "collection_interval": "5 minutes",
-    "historical_cutoff_requested": "2016-12-14",
+    "historical_cutoff_requested": "2016-12-15",
     "last_historical_update_count": 0,
     "intraday_snapshot_interval": "5 minutes",
     "intraday_candle_method": "OHLC aggregated from observed 5-minute snapshots",
