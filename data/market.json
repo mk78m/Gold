@@ -1,6 +1,6 @@
 {
   "schema": "gold-iran-market-v3",
-  "updated_at": "2026-12-23T08:17:00Z",
+  "updated_at": "2026-12-23T15:51:00Z",
   "source": "TGJU",
   "symbol": "IRG18",
   "currency": "IRR",
@@ -36746,6 +36746,11 @@
     {
       "time": "2026-12-23T08:15:00Z",
       "price": 249701000,
+      "source": "TGJU"
+    },
+    {
+      "time": "2026-12-23T15:50:00Z",
+      "price": 248961000,
       "source": "TGJU"
     }
   ],
